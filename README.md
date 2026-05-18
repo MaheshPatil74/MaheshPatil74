@@ -30,7 +30,7 @@
 </a>
 
 <a href="https://www.naukri.com/code360/profile/MaheshBPatil" target="blank">
-<img align="center" src="https://files.codingninjas.in/article_images/new-cn-logos-1-1711622387.svg" height="40" />
+<img align="center" src="https://www.svgrepo.com/show/330198/codingninjas.svg" height="40" />
 </a>
 
 <a href="https://www.geeksforgeeks.org/profile/maheshpatil19" target="blank">
