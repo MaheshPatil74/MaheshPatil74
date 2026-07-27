@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mahesh Patil</h1>
-<h3 align="center">Full Stack Developer | DSA Enthusiast | Software Developer Aspirant</h3>
+<h3 align="center">Full Stack Developer | DSA Enthusiast | Aspiring Cloud Engineer</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MaheshPatil74&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views" />
