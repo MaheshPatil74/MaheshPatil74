@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mahesh Patil</h1>
-<h3 align="center">Full Stack Developer | DSA Enthusiast | Aspiring Cloud Engineer</h3>
+<h3 align="center">Full Stack Developer | DSA Enthusiast </h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MaheshPatil74&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views" />
@@ -16,8 +16,9 @@
 ⚡ Love building scalable and real-world web applications  
 🧠 Interested in **Problem Solving, Web Development & Open Source**
 
----
 
+<!--
+---
 ## 🌐 Connect With Me
 
 <p align="left">
@@ -37,8 +38,8 @@
 <img align="center" src="https://cdn.simpleicons.org/geeksforgeeks" height="40" />
 </a>
 </p>
-
 ---
+-->
 
 # 💻 Tech Stack
 
@@ -73,7 +74,7 @@
 </p>
 
 ---
-
+<!--
 # 📚 DSA Journey
 
 I regularly solve coding problems to improve my:
@@ -88,7 +89,9 @@ I regularly solve coding problems to improve my:
 👉 [DSA Solved Problems](https://github.com/MaheshPatil74/DSA_Solved-Problem)
 
 ---
+-->
 
+<!--
 # 🔗 Coding Profiles
 
 | Platform | Profile |
@@ -98,7 +101,9 @@ I regularly solve coding problems to improve my:
 | 🔵 GeeksforGeeks | [maheshpatil19](https://www.geeksforgeeks.org/profile/maheshpatil19) |
 
 ---
+-->
 
+<!--
 # 📊 GitHub Stats
 
 <p align="center">
@@ -142,6 +147,7 @@ I regularly solve coding problems to improve my:
 </p>
 
 ---
+-->
 
 ## ✨ Quote I Follow
 
